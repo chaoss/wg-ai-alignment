@@ -1,10 +1,10 @@
-# AI Alignment ETHOS Values Alignment
+# AI Alignment ETHOS Protocol Values Alignment
 
-This metric model will eventually be a set of metrics which allow a community to determine how well a model, agent, skill or other component managed in a harness aligns with the expressed values of that community, as defined by the [ETHOS project](https://ethos-protocol.ai/).
+This metric model will eventually be a set of metrics which allow a community to determine how well a model, agent, skill or other component managed in a harness aligns with the expressed values of that community, as defined by the [ETHOS Protocol](https://ethos-protocol.ai/).
 
 To that end, a **first** goal is to determine what governing bodies, list-keepers (think SBOM) and foundations are already collating lists of attributes associated with the [social, economic and ecological](https://ethos-protocol.ai/faq/#beyond-technical-enforcement-what-else-will-influence-compliance) considerations in ETHOS ([which are based on the UNESCO definition for ethical AI](https://ethos-protocol.ai/faq/#how-do-you-define-ai-ethics)).
 
-This will allo us to build on what exists, and to discuss and plan for filling gaps we might need to.  For now, we are just colelcting sources, the proess of evaluating and rating will happen when we confirm the attributes ETHOS requires.
+This will allo us to build on what exists, and to discuss and plan for filling gaps we might need to.  For now, we are just colelcting sources, the proess of evaluating and rating will happen when we confirm the attributes the ETHOS Protocol requires.
 
 
 
